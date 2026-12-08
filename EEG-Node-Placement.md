@@ -35,24 +35,28 @@ If a cable comes out, put it back in the **same port** using this map.
 ### Headset 1
 
 <p align="center">
-  <img width="450" alt="headset1-cable-map" src="https://github.com/user-attachments/assets/77d3e087-5fbe-4978-acc2-3eab9ec96484" />
+  <img width="450" alt="headset1-cable-map" src="https://github.com/user-attachments/assets/2973a75c-9586-447d-9c47-6a0714115d27" />
 </p>
 
 
-| Port | Cable # | | Port | Cable # |
-|------|---------|-|------|---------|
-| Fp1  | 16      | | Fp2  | 20      |
-| F7   | 6       | | F8   | 19      |
-| F3   | 11      | | F4   | 14      |
-| T3   | 18      | | T4   | 13      |
-| C3   | 3       | | C4   | 7       |
-| T5   | 9       | | T6   | 17      |
-| P3   | 4       | | P4   | 21      |
-| O1   | 15      | | O2   | 2       |
-| Pz   | 8       | |      |         |
-| Fz   | *Not plugged in* | | Cz | *Not plugged in* |
+| Region      | Port | Cable # | Port | Cable # | Port | Cable # |
+|-------------|------|---------|------|---------|------|---------|
+| Pre-frontal | Fp1  | 16      | —    | —       | Fp2  | 20      |
+| Ground      | —    | —       | **GND** | **5** | —    | —       |
+| Frontal     | F7   | 6       | Fz   | *N/C*   | F8   | 19      |
+| Frontal     | F3   | 11      | —    | —       | F4   | 14      |
+| Central     | T3   | 18      | Cz   | *N/C*   | T4   | 13      |
+| Central     | C3   | 3       | —    | —       | C4   | 7       |
+| Reference   | —    | —       | **REF** | *TBD* | —    | —       |
+| Parietal    | P3   | 4       | Pz   | 8       | P4   | 21      |
+| Temporal    | T5   | 9       | —    | —       | T6   | 17      |
+| Occipital   | O1   | 15      | —    | —       | O2   | 2       |
 
-**In use:** 17 cables · **Empty ports:** Fz, Cz
+**Columns:** Left hemisphere · Midline · Right hemisphere
+**N/C** = not connected (port left empty)
+
+**In use:** 17 electrode cables + GND + REF · **Empty ports:** Fz, Cz
+**Unassigned cables:** 1, 10, 12
 
 ### Headset 2
 
