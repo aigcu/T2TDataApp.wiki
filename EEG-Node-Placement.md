@@ -2,7 +2,7 @@
 
 View from above the head. Nose is at the top; the subject's left is on the left.
 
-![EEG 21-channel node placement](<img width="600" height="720" alt="eeg-21ch-layout" src="https://github.com/user-attachments/assets/59218b77-d07e-44ce-a0f4-f9da4aa276ed" />)
+<img width="600" height="720" alt="eeg-21ch-layout" src="https://github.com/user-attachments/assets/59218b77-d07e-44ce-a0f4-f9da4aa276ed" />
 
 ### Electrode Reference Table
 
