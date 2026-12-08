@@ -3,7 +3,7 @@
 View from above the head. Nose is at the top; the subject's left is on the left.
 
 <p align="center">
- <img width="1200" height="1440" alt="eeg-21ch-layout-dark" src="https://github.com/user-attachments/assets/bf5a5664-66fd-429b-9f4e-8c0eac62c52e" />
+ <img width="500" height="520" alt="eeg-21ch-layout-dark" src="https://github.com/user-attachments/assets/bf5a5664-66fd-429b-9f4e-8c0eac62c52e" />
 </p>
 
 ### Electrode Reference Table
