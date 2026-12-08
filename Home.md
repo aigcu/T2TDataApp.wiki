@@ -2,6 +2,7 @@ Welcome to the Thought to Text (T2T) wiki! Thought to Text is a CAIR student res
 
 ## Planning
 * [[EEG headset Setup Protocol]]
+* [[EEG Node Placement]]
 
 ## Literature Review
 * [Literature Review Documentation](https://mygcuedu6961-my.sharepoint.com/:w:/g/personal/jdiazzapat_my_gcu_edu/IQD4vV0JFE6gT6QQr00CIw3tAesrhwhATcnidxiohjsspkA?e=Zw1QU3)
