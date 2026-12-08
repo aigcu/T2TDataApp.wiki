@@ -2,26 +2,7 @@
 
 View from above the head. Nose is at the top; the subject's left is on the left.
 
-```
-                        FRONT (Nose)
-                             ^
-                            / \
-             ( Fp1 )---------+----------( Fp2 )
-                             |
-                          [ GND ]
-                             |
-       ( F7 )     ( F3 )   ( Fz )   ( F4 )     ( F8 )
-                             |
- ((T3))---( C3 )-----------( Cz )-----------( C4 )---((T4))
-(L ear)                      |                       (R ear)
-                          [ REF ]
-                             |
-       ( T5 )     ( P3 )   ( Pz )   ( P4 )     ( T6 )
-                             |
-                ( O1 )-------+--------( O2 )
-
-                        BACK (Inion)
-```
+![EEG 21-channel node placement](eeg-21ch-layout.svg)
 
 ### Electrode Reference Table
 
