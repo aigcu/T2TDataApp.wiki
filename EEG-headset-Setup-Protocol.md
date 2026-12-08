@@ -44,7 +44,7 @@
 | 21 gray electrode cables | Sponge holder on one end, touch-proof connector on the other; numbered on both ends. **Kept in the cap.** |
 | Hydro-Link sponges | White cylindrical sponges that hold the saline |
 | Gelfree BCI Cap | 21 labelled ports (10–20 system). Sizes S 50–54 cm, M 54–58 cm, L 58–62 cm |
-| Velcro chin strap | |
+| Velcro chin strap | I think you can figure this one out |
 | Beaker (250 mL) and teaspoon | For the saline |
 | Towel and cotton swabs | Blotting sponges; parting hair |
 | Clear board case | Holds the Cyton + Daisy |
