@@ -7,7 +7,7 @@ https://mygcuedu6961-my.sharepoint.com/:w:/g/personal/jdiazzapat_my_gcu_edu/IQD4
 ## Pipeline
 
 ## Data Collection
-* [test]
+* [[test]]
 ## Experiments
 
 ## Decisions
